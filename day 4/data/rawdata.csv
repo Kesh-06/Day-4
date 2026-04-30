@@ -1,0 +1,11 @@
+﻿user_id,email,age,region,revenue,category,engagement_score
+1,user1@gmail.com,22,North,1200,A,75
+2,user2@gmail.com,25,South,1500,B,80
+3,user3@gmail.com,,East,900,A,60
+4,user4@gmail.com,30,West,2000,C,90
+5,,28,North,1700,B,85
+6,user6@gmail.com,35,South,2200,A,95
+7,user7@gmail.com,40,East,1100,C,70
+8,user8@gmail.com,29,West,1300,B,65
+9,user9@gmail.com,24,North,800,A,50
+10,user10@gmail.com,31,South,2100,C,88
